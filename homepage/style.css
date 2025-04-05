@@ -1,181 +1,209 @@
 :root {
-    --primary: #4f46e5;
-    --secondary: #6366f1;
-    --bg: #f9fafb;
-    --text: #111827;
+  --primary: #e87b22;
+  --secondary: #e37d49;
+  --bg: rgb(19, 19, 19);
+  --text: #111827;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background-color: rgb(35, 34, 34);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logos {
+  width: 70px;
+  margin-top: -15px;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+}
+
+.logo span {
+  margin-left: 10px;
+  margin-top: -15px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  margin-top: -15px;
+}
+
+nav ul li a:hover {
+  color: var(--primary);
+}
+
+nav ul li a button {
+  background-color: #e87b22;
+  border: none;
+  border-radius: 4px;
+  height: 2rem;
+  width: 7rem;
+  color: white;
+  font-weight: 600;
+}
+
+nav ul li a button:hover {
+  background-color: #f76c27;
+  transition: ease 0.3s;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 60px 10%;
+  height: 480px;
+  background-image: url(/homepage/Banner.png);
+  background-size: 100%;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: var(--primary);
+  animation: fadeInLeft 1s ease;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: white;
+  animation: fadeInLeft 1.3s ease;
+}
+
+.hero-buttons a {
+  text-decoration: none;
+  padding: 12px 24px;
+  margin-right: 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #f76c27;
+}
+
+.btn-secondary {
+  background-color: #e5e7eb;
+  color: var(--primary);
+}
+
+.btn-secondary:hover {
+  background-color: #d1d5db;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.features {
+  padding: 60px 10%;
+  background-color: rgb(19, 19, 19);
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  background-color: #5b5b5c;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+.feature-card p {
+  color: white;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  background-color: rgb(19, 19, 19);
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
   }
-  
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
-  
-  body {
-    font-family: 'Segoe UI', sans-serif;
-    background-color: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
   }
-  
-  header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 40px;
-    background-color: white;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-    position: sticky;
-    top: 0;
-    z-index: 10;
+  50% {
+    transform: translateY(-10px);
   }
-  .logos{
-    width:80px
-  }
-  .logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: var(--primary);
-  }
-  
-  nav ul {
-    list-style: none;
-    display: flex;
-    gap: 20px;
-  }
-  
-  nav ul li a {
-    text-decoration: none;
-    color: #374151;
-    font-weight: 500;
-    transition: color 0.3s ease;
-  }
-  
-  nav ul li a:hover {
-    color: var(--primary);
-  }
-  
-  .hero {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    padding: 60px 10%;
-    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
-  }
-  
-  .hero-content {
-    flex: 1;
-    min-width: 300px;
-  }
-  
-  .hero-content h1 {
-    font-size: 42px;
-    margin-bottom: 20px;
-    color: var(--primary);
-    animation: fadeInLeft 1s ease;
-  }
-  
-  .hero-content p {
-    font-size: 18px;
-    margin-bottom: 30px;
-    animation: fadeInLeft 1.3s ease;
-  }
-  
-  .hero-buttons a {
-    text-decoration: none;
-    padding: 12px 24px;
-    margin-right: 15px;
-    border-radius: 8px;
-    font-weight: bold;
-    transition: background-color 0.3s ease;
-  }
-  
-  .btn-primary {
-    background-color: var(--primary);
-    color: white;
-  }
-  
-  .btn-primary:hover {
-    background-color: #4338ca;
-  }
-  
-  .btn-secondary {
-    background-color: #e5e7eb;
-    color: var(--primary);
-  }
-  
-  .btn-secondary:hover {
-    background-color: #d1d5db;
-  }
-  
-  .hero-image img {
-    width: 100%;
-    max-width: 450px;
-    animation: float 3s ease-in-out infinite;
-  }
-  
-  .features {
-    padding: 60px 10%;
-    background-color: white;
-    text-align: center;
-  }
-  
-  .features h2 {
-    font-size: 32px;
-    margin-bottom: 40px;
-    color: var(--text);
-  }
-  
-  .features-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
-  }
-  
-  .feature-card {
-    background-color: #f3f4f6;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
-    transition: transform 0.3s ease;
-  }
-  
-  .feature-card:hover {
-    transform: translateY(-5px);
-  }
-  
-  .feature-card h3 {
-    font-size: 20px;
-    color: var(--primary);
-    margin-bottom: 10px;
-  }
-  
-  footer {
-    text-align: center;
-    padding: 30px;
-    background-color: #f1f5f9;
-    color: #6b7280;
-    font-size: 14px;
-    margin-top: 40px;
-  }
-  
-  @keyframes fadeInLeft {
-    from {
-      opacity: 0;
-      transform: translateX(-30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  
-  @keyframes float {
-    0%, 100% {
-      transform: translateY(0px);
-    }
-    50% {
-      transform: translateY(-10px);
-    }
-  }
-  
+}
