@@ -46,7 +46,7 @@
   
   nav ul li a {
     text-decoration: none;
-    color: #374151;
+    color : #374151;
     font-weight: 500;
     transition: color 0.3s ease;
   }
@@ -157,25 +157,5 @@
     color: #6b7280;
     font-size: 14px;
     margin-top: 40px;
-  }
-  
-  @keyframes fadeInLeft {
-    from {
-      opacity: 0;
-      transform: translateX(-30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  
-  @keyframes float {
-    0%, 100% {
-      transform: translateY(0px);
-    }
-    50% {
-      transform: translateY(-10px);
-    }
   }
   
