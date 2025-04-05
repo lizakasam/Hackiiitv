@@ -43,10 +43,10 @@
   }
   
   .hero {
-    background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
     text-align: center;
     padding: 100px 20px;
     border-bottom-left-radius: 80px;
+    background-color: rgb(50, 44, 44);
   }
   
   .hero-content h2 {
@@ -61,12 +61,12 @@
   
   .btn {
     padding: 12px 30px;
-    background-color: var(--main);
-    color: white;
+    background-color: white;
+    color: #e87b22;
     border: none;
     border-radius: 8px;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 700;
   }
   
   .card-section {
@@ -117,7 +117,7 @@
     background-color: #e87b22;
     color: white;
   }
-  
+
   .card button {
     padding: 8px 20px;
     margin-top: 10px;
@@ -126,32 +126,7 @@
     border: none;
     border-radius: 6px;
     cursor: pointer;
-  }
-  
-  .testimonial-section {
-    padding: 60px 10%;
-    background: var(--dark);
-    color: white;
-    text-align: center;
-  }
-  
-  .testimonial-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    margin-top: 30px;
-  }
-  
-  .testimonial {
-    background: var(--glass);
-    padding: 30px;
-    border-radius: 12px;
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255,255,255,0.2);
-    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
-    font-style: italic;
-  }
-  
+  }  
   footer {
     text-align: center;
     padding: 30px;
