@@ -1,0 +1,106 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: rgb(35, 34, 34);
+  display: flex;
+  align-items: center;
+  height: 100vh;
+}
+.sideimage {
+  margin-left: 0px;
+}
+.sideimage img {
+  height: 45rem;
+}
+.login-container {
+  width: 100%;
+  max-width: 450px;
+  background-color: black;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 1s ease;
+  margin-left: 100px;
+}
+
+.login-box h2 {
+  color: #e87b22;
+  margin-bottom: 5px;
+}
+
+.login-box span {
+  color: #e87b22;
+}
+
+.login-box p {
+  font-size: 14px;
+  color: white;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: white;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 93.5%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+input:focus {
+  border-color: #e87b22;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #e87b22;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #f76c27;
+}
+
+.extra-links {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.extra-links a {
+  text-decoration: none;
+  color: #e87b22;
+  font-weight: 500;
+}
+
+.extra-links span {
+  color: #ccc;
+  margin: 0 10px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
